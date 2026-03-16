@@ -1,0 +1,1 @@
+python manage.py import_pairs --left=./data/left.csv --right=./data/right.csv
